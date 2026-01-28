@@ -1,0 +1,2 @@
+# Movilidad-urbana-y-productividad-economica-en-ciudades-de-LATAM-Caso-Practico-Tripleten
+En el supuesto se debía entregar un reporte para entender cómo la movilidad urbana se relacionaba con la productividad económica en las principales ciudades latinoamericanas.  El objetivo del banco era identificar en qué ciudades invertir en infraestructura de transporte para aumentar la productividad y el bienestar de la población.
